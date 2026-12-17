@@ -1,0 +1,8 @@
+[
+  {
+    "event": "hubspot_chat",
+    "chat_action": "conversation_started",
+    "conversation_id": "8123456789",
+    "page_path": "/pricing/"
+  }
+]
